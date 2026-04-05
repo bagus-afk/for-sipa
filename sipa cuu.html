@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>aku sayang banget sama sipa</title>
+
+</head>
+<body style = "background-color : black">
+
+<h1><span style="color:white">i love you</span></h1>
+
+<img src="sipa.jpg" height="350">
+<style>
+    body {
+      background-image: url('bunga untuk sipa.jpg');
+      background-size: cover;        /* biar nutup semua layar */
+      background-repeat: no-repeat;  /* biar ga keulang */
+      background-position: center;   /* posisi tengah */
+    }
+  </style>
+<h4><span style="background-color:grey"><span style="color:white">alasan aku sayang sama sipaa</span></span></h4>
+<div style="color:white">
+
+<ol type:"1">
+  <li>cantik</li>
+  <li>baik</li>
+  <li>manis</li>
+  <li>pintar</li>
+  <li>ceria</li>
+  <li>banyak deh pokoknya mah</li>
+</ol>
+<h4 style="background-color:grey">aku sih aslinya mau nambah vidio sipa velocity, tapi aku ngga tau cara mindahinnya.. hehehe</h4
+
+</div>
+
+<h4 style="color:#db7676 ; background-color:white">mau tau ngga sebesar apa cintaku pada sipa? coba pencet tombol ini</h4>
+<button id="cinta" onclick="besar()">sipa cuma milikku🫰🏻</button>
+
+<script>
+  let ukuran = 20; // ukuran awal
+
+  function besar() {
+    ukuran += 10; // tiap klik tambah besar
+    document.getElementById("cinta").style.fontSize = ukuran + "px";
+  }
+</script>
+<style>
+.heart {
+  position: fixed;
+  top: -10px;
+  color: red;
+  animation: jatuh 5s linear infinite;
+}
+@keyframes jatuh {
+  to { transform: translateY(100vh); }
+}
+</style>
+
+<script>
+setInterval(() => {
+  let h = document.createElement("div");
+  h.className = "heart";
+  h.innerHTML = "❤️";
+  h.style.left = Math.random()*100 + "vw";
+  document.body.appendChild(h);
+}, 500);
+</script>
+<br><br><br>
+
+<h3>pencet tombol play plis.. chrome ngga support autoplay</h3>
+<audio controls loop>
+  <source src="plis.mp3" type="audio/mpeg">
+</audio>
+</body>
+</html>
